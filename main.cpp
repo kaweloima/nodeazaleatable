@@ -35,16 +35,36 @@ void cube_value() {
     (void)cube;
 }
 
+void pick_max() {
+    int a = 17, b = 42, c = 8;
+    int m = a;
+    if (b > m) m = b;
+    if (c > m) m = c;
+    (void)m;
+}
+
+void square_value() {
+    int x = 12;
+    int square = x * x;
+    (void)square;
+}
+
 extern "C" int subtle_beacon();
-extern "C" void placid_spruce();
-extern "C" void radiant_kite();
+extern "C" void gentle_orbit();
+extern "C" void subtle_signal();
+extern "C" void noble_fjord();
+extern "C" void prime_kite();
 
 int main() {
     geometric_sum();
     factorial_sum();
     text_contains();
     cube_value();
-    placid_spruce();
-    radiant_kite();
+    pick_max();
+    square_value();
+    gentle_orbit();
+    subtle_signal();
+    noble_fjord();
+    prime_kite();
     return subtle_beacon();
 }
